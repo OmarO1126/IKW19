@@ -46,3 +46,6 @@
 [submodule "custom_addons/stock_picking_return_credit_note"]
 	path = custom_addons/stock_picking_return_credit_note
 	url = git@github.com:businessinsights-mx/stock_picking_return_credit_note.git
+[submodule "custom_addons/bizin_sales_tetra_commissions"]
+	path = custom_addons/bizin_sales_tetra_commissions
+	url = git@github.com:businessinsights-mx/bizin_sales_tetra_commissions.git
