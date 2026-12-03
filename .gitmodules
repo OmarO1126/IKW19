@@ -49,3 +49,6 @@
 [submodule "custom_addons/bizin_sales_tetra_commissions"]
 	path = custom_addons/bizin_sales_tetra_commissions
 	url = git@github.com:businessinsights-mx/bizin_sales_tetra_commissions.git
+[submodule "custom_addons/check_invoices_sat_button"]
+	path = custom_addons/check_invoices_sat_button
+	url = git@github.com:businessinsights-mx/check_invoices_sat_button.git
