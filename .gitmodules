@@ -52,3 +52,6 @@
 [submodule "custom_addons/check_invoices_sat_button"]
 	path = custom_addons/check_invoices_sat_button
 	url = git@github.com:businessinsights-mx/check_invoices_sat_button.git
+[submodule "custom_addons/transport_by_waves_ikw"]
+	path = custom_addons/transport_by_waves_ikw
+	url = git@github.com:businessinsights-mx/transport_by_waves_ikw.git
